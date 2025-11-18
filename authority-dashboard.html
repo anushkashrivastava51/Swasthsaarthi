@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Authority Dashboard - Swasth Saarthi</title>
+    
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9/dist/chart.umd.min.js"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #22c55e;
+            --secondary-color: #bbf7d0;
+            --accent-color: #16a34a;
+            --text-primary: #1f2937;
+            --text-secondary: #6b7280;
+        }
+    }
+
+    @layer components {
+        .card {
+            @apply bg-white rounded-xl shadow-lg p-6;
+        }
+    }
+
+    @layer base {
+        body {
+            background-image: url('https://app.trickle.so/storage/public/images/usr_17e28ce870000001/a867acb4-cb1c-4d2d-b423-c7857ea44567.png?w=520&h=266');
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-size: 400px;
+            position: relative;
+        }
+        
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(255, 255, 255, 0.92);
+            z-index: -1;
+        }
+    }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    
+    <script type="text/babel" src="components/AuthorityHeader.js"></script>
+    <script type="text/babel" src="components/MetricsOverview.js"></script>
+    <script type="text/babel" src="components/VillageHealthMap.js"></script>
+    <script type="text/babel" src="components/ResourceAllocation.js"></script>
+    <script type="text/babel" src="components/VillageStatusCompute.js"></script>
+    <script type="text/babel" src="utils/villageRiskEngine.js"></script>
+    <script type="text/babel" src="utils/testDataGenerator.js"></script>
+    <script type="text/babel" src="utils/healthMetricsAgent.js"></script>
+    <script type="text/babel" src="authority-dashboard-app.js"></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Swasth Saarthi</title>
+    
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #22c55e;
+            --secondary-color: #bbf7d0;
+            --accent-color: #16a34a;
+            --text-primary: #1f2937;
+            --text-secondary: #6b7280;
+        }
+    }
+
+    @layer components {
+        .btn-primary {
+            @apply px-6 py-3 bg-[var(--primary-color)] text-white rounded-lg font-medium hover:bg-[var(--accent-color)] transition-colors;
+        }
+        
+        .card {
+            @apply bg-white rounded-xl shadow-lg p-6;
+        }
+    }
+
+    @layer base {
+        body {
+            background-image: url('https://app.trickle.so/storage/public/images/usr_17e28ce870000001/a867acb4-cb1c-4d2d-b423-c7857ea44567.png?w=520&h=266');
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-size: 400px;
+            position: relative;
+        }
+        
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(255, 255, 255, 0.92);
+            z-index: -1;
+        }
+    }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    
+    <script type="text/babel" src="utils/offlineManager.js"></script>
+    <script type="text/babel" src="utils/reminderScheduler.js"></script>
+    <script type="text/babel" src="components/ProfileModal.js"></script>
+    <script type="text/babel" src="components/DashboardHeader.js"></script>
+    <script type="text/babel" src="components/OfflineIndicator.js"></script>
+    <script type="text/babel" src="components/SymptomChecker.js"></script>
+
+    <script type="text/babel" src="components/ReminderSystem.js"></script>
+    <script type="text/babel" src="components/FamilyHealthCard.js"></script>
+    <script type="text/babel" src="components/VoiceMode.js"></script>
+    <script type="text/babel" src="utils/qrGenerator.js"></script>
+    <script type="text/babel" src="utils/textToSpeech.js"></script>
+    <script type="text/babel" src="utils/familyHealthHelpers.js"></script>
+    <script type="text/babel" src="components/MedicineScanner.js"></script>
+    <script type="text/babel" src="utils/prescriptionOCREngine.js"></script>
+    <script type="text/babel" src="utils/prescriptionParser.js"></script>
+    <script type="text/babel" src="utils/prescriptionTranslationEngine.js"></script>
+    <script type="text/babel" src="components/ProcessingState.js"></script>
+    <script type="text/babel" src="components/ExtractedTab.js"></script>
+    <script type="text/babel" src="components/StructuredTab.js"></script>
+    <script type="text/babel" src="components/TranslatedTab.js"></script>
+    <script type="text/babel" src="components/ResultsDisplay.js"></script>
+    <script type="text/babel" src="components/PrescriptionInput.js"></script>
+    <script type="text/babel" src="components/PrescriptionAnalyzer.js"></script>
+    <script type="text/babel" src="components/ChatbotAssistant.js"></script>
+    <script type="text/babel" src="components/MemberCard.js"></script>
+    <script type="text/babel" src="components/MemberDetailModal.js"></script>
+    <script type="text/babel" src="components/FamilyTimeline.js"></script>
+    <script type="text/babel" src="components/QRScanner.js"></script>
+    <script type="text/babel" src="components/VideoCallCTA.js"></script>
+    <script type="text/babel" src="utils/languageContext.js"></script>
+    <script type="text/babel" src="utils/medicineScannerAgent.js"></script>
+    <script type="text/babel" src="utils/diagnosisAgent.js"></script>
+    <script type="text/babel" src="utils/translationAgent.js"></script>
+
+    <script type="text/babel" src="utils/chatbotAgent.js"></script>
+    <script type="text/babel" src="dashboard-app.js"></script>
+</body>
+</html>
